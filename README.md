@@ -21,7 +21,7 @@ test-data/
 Clone repository
 
 ```bash
-git clone https://github.com/your-org/vertical-ui-automation.git
+git clone https://github.com/SiennaMillerOfficial/vertical-ui-automation.git
 ```
 
 Install dependencies
@@ -62,6 +62,3 @@ npm run report
 - Utility Helpers
 - HTML Reporting
 
-## Author
-
-QA Automation Team
