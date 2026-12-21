@@ -39,4 +39,8 @@ export class LoginPage {
   async verifyLoginPageLoaded() {
     await expect(this.page).toHaveTitle(/Test Login/);
   }
+
+  async verifyErrorMessage(message: string) {
+    await expect(this.page.locator('#error')).toHaveText(message);
+  }
 }

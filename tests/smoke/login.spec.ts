@@ -23,4 +23,18 @@ test.describe('Login Smoke Tests', () => {
     await dashboardPage.verifyCurrentUrl();
   });
 
+  test('Verify login fails with an invalid username', async ({
+    loginPage
+  }) => {
+
+    await loginPage.navigateToLoginPage();
+
+    await loginPage.login(
+      users.invalidUser.username,
+      users.invalidUser.password
+    );
+
+    await loginPage.verifyErrorMessage('Your username is invalid!');
+  });
+
 });
