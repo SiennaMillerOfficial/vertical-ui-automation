@@ -10,11 +10,13 @@ A Playwright + TypeScript UI automation framework following the Page Object Mode
 
 ## Framework Structure
 
-tests/
-pages/
-fixtures/
-utils/
-test-data/
+```
+tests/       test specs (tests/smoke = smoke suite)
+pages/       page objects (LoginPage, DashboardPage)
+fixtures/    custom Playwright fixtures that create the page objects
+utils/       helpers and logger
+test-data/   test users (users.json)
+```
 
 ## Installation
 
