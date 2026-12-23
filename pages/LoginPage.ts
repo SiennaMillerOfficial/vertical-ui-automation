@@ -10,9 +10,8 @@ export class LoginPage {
 
   async navigateToLoginPage() {
 
-    await this.page.goto(
-      'https://practicetestautomation.com/practice-test-login/'
-    );
+    // baseURL is set in playwright.config.ts
+    await this.page.goto('/practice-test-login/');
   }
 
   async enterUsername(username: string) {
