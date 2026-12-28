@@ -56,6 +56,12 @@ Generate HTML report
 npm run report
 ```
 
+Check TypeScript types
+
+```bash
+npm run typecheck
+```
+
 ## Design Pattern
 
 - Page Object Model (POM)
